@@ -35,13 +35,11 @@ project:
     EM: electromagnetics
   # github:
   # bibliography: []
-site:
-  template: article-theme
-  actions:
+  downloads:
     - title: pdf
       url: Heagy-2023-3DEM-7.pdf
-      static: true
     - title: slides
       url: presentation/Heagy-3DEM-7.pdf
-      static: true
+site:
+  template: article-theme
   domains: []
